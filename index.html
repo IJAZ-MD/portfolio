@@ -4,50 +4,60 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mohamed Ijaz | Data Analyst</title>
+<meta name="description" content="Mohamed Ijaz — Data Analyst skilled in Python, SQL, and Power BI. Turning raw data into actionable insights.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<div class="background"></div>
+<!-- Particle Canvas Background -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- Audio -->
+<audio id="hover-sound" preload="auto" src="https://cdn.pixabay.com/audio/2022/03/15/audio_53ca7e4417.mp3"></audio>
+<audio id="click-sound" preload="auto" src="https://cdn.pixabay.com/audio/2022/03/10/audio_b76e0ea58f.mp3"></audio>
+
+<!-- Sound Toggle -->
+<button id="sound-toggle" title="Toggle Sound">
+    <i class="fas fa-volume-up"></i>
+</button>
 
 <!-- HERO -->
-<header class="hero">
-
+<header class="hero" id="hero">
     <div class="hero-container">
-
         <div class="hero-text">
+            <p class="hero-label">Hello, I'm</p>
             <h1 class="name">Mohamed Ijaz</h1>
-            <p class="typing"></p>
+            <p class="typing" id="typing-el"></p>
 
             <div class="social-links">
-                <a href="mailto:mohamedijaz1247@gmail.com"><i class="fas fa-envelope"></i></a>
-                <a href="https://github.com/IJAZ-MD" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/mohamed-ijaz-b78919324/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:mohamedijaz1247@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/IJAZ-MD" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/mohamed-ijaz-b78919324/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
         </div>
 
         <div class="hero-image">
-            <!-- Replace photo.jpg with your image file -->
             <img src="ijxz2.jpeg" alt="Mohamed Ijaz">
         </div>
-
     </div>
-
 </header>
 
 <!-- ABOUT -->
-<section class="glass">
-    <h2>About Me</h2>
+<section class="card reveal" id="about">
+    <h2><span class="section-number">01.</span> About Me</h2>
     <p>
         Passionate Data Analyst skilled in Python, SQL and Power BI.
         I specialize in data cleaning, visualization and trend analysis.
         I build interactive dashboards and extract insights that drive data-driven decisions.
     </p>
 </section>
-<section class="glass">
-    <h2>Education</h2>
+
+<!-- EDUCATION -->
+<section class="card reveal" id="education">
+    <h2><span class="section-number">02.</span> Education</h2>
 
     <div class="education-item">
         <a href="https://thenewcollege.edu.in/" target="_blank" class="edu-link">
@@ -68,134 +78,283 @@
             </div>
         </a>
     </div>
-
 </section>
+
 <!-- SKILLS -->
-<section class="glass">
-    <h2>Data Analyst Tools</h2>
+<section class="card reveal" id="skills">
+    <h2><span class="section-number">03.</span> Data Analyst Tools</h2>
 
     <div class="skills-grid">
-        <div>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+        <div class="skill-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
             <span>Python</span>
         </div>
-
-        <div>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg">
-            <span>Pandas</span>
+        <div class="skill-item">
+            <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" alt="Data Formulator">
+            <span>Data Formulator</span>
         </div>
-
-        <div>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+        <div class="skill-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
             <span>SQL</span>
         </div>
-
-        <div>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
+        <div class="skill-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI">
             <span>Power BI</span>
         </div>
-
-        <div>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg">
+        <div class="skill-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" alt="Excel">
             <span>Excel</span>
         </div>
-
-        <div>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+        <div class="skill-item">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
             <span>GitHub</span>
         </div>
     </div>
 </section>
 
 <!-- PROJECTS -->
-<section class="glass">
-    <h2>Projects</h2>
+<section class="card reveal" id="projects">
+    <h2><span class="section-number">04.</span> Projects</h2>
 
-    <div class="project-card">
-        <h3>Google Search Trend Analysis</h3>
-        <p>
-            Comparative time-series analysis of AI tools using Python 
-            with data visualization and trend insights.
-        </p>
-        <a href="https://github.com/IJAZ-MD/google-search-trend-analysis" target="_blank">
-            View on GitHub →
-        </a>
-    </div>
+    <div class="projects-grid">
+        <div class="project-card">
+            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Google Search Trend Analysis</h3>
+            <p>
+                Comparative time-series analysis of AI tools using Python 
+                with data visualization and trend insights.
+            </p>
+            <a href="https://github.com/IJAZ-MD/google-search-trend-analysis" target="_blank">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
 
-    <div class="project-card">
-        <h3>Customer Behaviour Analysis</h3>
-        <p>
-            Customer purchasing pattern analysis with insights-driven dashboards 
-            and performance tracking.
-        </p>
-        <a href="https://github.com/IJAZ-MD/CUSTOMER_BEHAVIOUR_ANALYSIS" target="_blank">
-            View on GitHub →
-        </a>
-    </div>
+        <div class="project-card">
+            <div class="project-icon"><i class="fas fa-users"></i></div>
+            <h3>Customer Behaviour Analysis</h3>
+            <p>
+                Customer purchasing pattern analysis with insights-driven dashboards 
+                and performance tracking.
+            </p>
+            <a href="https://github.com/IJAZ-MD/CUSTOMER_BEHAVIOUR_ANALYSIS" target="_blank">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
 
-    <div class="project-card">
-        <h3>Regional Sales Analysis</h3>
-        <p>
-            Regional sales performance evaluation with KPI tracking, 
-            trend analysis and actionable insights.
-        </p>
-        <a href="https://github.com/IJAZ-MD/Regional-sales-analysis" target="_blank">
-            View on GitHub →
-        </a>
+        <div class="project-card">
+            <div class="project-icon"><i class="fas fa-map-marked-alt"></i></div>
+            <h3>Regional Sales Analysis</h3>
+            <p>
+                Regional sales performance evaluation with KPI tracking, 
+                trend analysis and actionable insights.
+            </p>
+            <a href="https://github.com/IJAZ-MD/Regional-sales-analysis" target="_blank">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon"><i class="fas fa-globe"></i></div>
+            <h3>Web Traffic Analysis</h3>
+            <p>
+                Analyzing website traffic patterns, visitor engagement, and traffic sources
+                to optimize online presence and user acquisition.
+            </p>
+            <a href="https://github.com/IJAZ-MD/web-traffic-ananlysis" target="_blank">
+                View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
     </div>
 </section>
 
 <footer>
-    © 2026 Mohamed Ijaz | mohamedijaz1247@gmail.com
+    <p>&copy; 2026 Mohamed Ijaz &middot; mohamedijaz1247@gmail.com</p>
 </footer>
 
-<!-- Scroll Reveal Animation -->
 <script>
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
+// ========== ANTIGRAVITY GRID PARTICLE SYSTEM ==========
+const canvas = document.getElementById('particle-canvas');
+const ctx = canvas.getContext('2d');
+let mouse = { x: -1000, y: -1000 };
+let dots = [];
+const DOT_SPACING = 30;
+const REPULSE_RADIUS = 120;
+const RETURN_SPEED = 0.08;
+const REPULSE_FORCE = 0.4;
+const FRICTION = 0.92;
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    initGrid();
+}
+
+class Dot {
+    constructor(x, y) {
+        this.baseX = x;
+        this.baseY = y;
+        this.x = x;
+        this.y = y;
+        this.vx = 0;
+        this.vy = 0;
+        this.size = 1.2;
+        this.color = 'rgba(34, 211, 238, 0.35)';
+    }
+
+    draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = this.color;
+        ctx.fill();
+    }
+
+    update() {
+        const dx = mouse.x - this.x;
+        const dy = mouse.y - this.y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+
+        if (dist < REPULSE_RADIUS) {
+            const angle = Math.atan2(dy, dx);
+            const force = (REPULSE_RADIUS - dist) / REPULSE_RADIUS;
+            this.vx -= Math.cos(angle) * force * 15;
+            this.vy -= Math.sin(angle) * force * 15;
         }
+
+        // Spring physics
+        const springX = (this.baseX - this.x) * RETURN_SPEED;
+        const springY = (this.baseY - this.y) * RETURN_SPEED;
+
+        this.vx += springX;
+        this.vy += springY;
+        this.vx *= FRICTION;
+        this.vy *= FRICTION;
+
+        this.x += this.vx;
+        this.y += this.vy;
+    }
+}
+
+function initGrid() {
+    dots = [];
+    const rows = Math.ceil(canvas.height / DOT_SPACING) + 1;
+    const cols = Math.ceil(canvas.width / DOT_SPACING) + 1;
+
+    for (let i = 0; i < rows; i++) {
+        for (let j = 0; j < cols; j++) {
+            dots.push(new Dot(j * DOT_SPACING, i * DOT_SPACING));
+        }
+    }
+}
+
+function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    dots.forEach(dot => {
+        dot.update();
+        dot.draw();
+    });
+    requestAnimationFrame(animateParticles);
+}
+
+window.addEventListener('mousemove', e => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+});
+
+window.addEventListener('resize', resize);
+
+resize();
+animateParticles();
+
+// ========== SOUND SYSTEM ==========
+let soundEnabled = true;
+const hoverSound = document.getElementById('hover-sound');
+const clickSound = document.getElementById('click-sound');
+const soundToggle = document.getElementById('sound-toggle');
+
+hoverSound.volume = 0.15;
+clickSound.volume = 0.2;
+
+soundToggle.addEventListener('click', () => {
+    soundEnabled = !soundEnabled;
+    soundToggle.innerHTML = soundEnabled
+        ? '<i class="fas fa-volume-up"></i>'
+        : '<i class="fas fa-volume-mute"></i>';
+});
+
+function playSound(sound) {
+    if (!soundEnabled) return;
+    const s = sound.cloneNode();
+    s.volume = sound.volume;
+    s.play().catch(() => {});
+}
+
+// ========== MAGNETIC CARDS ==========
+const magneticEls = document.querySelectorAll('.project-card, .skill-item, .education-item, .hero-image img');
+
+magneticEls.forEach(el => {
+    el.addEventListener('mousemove', e => {
+        const rect = el.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+        const x = (e.clientX - centerX) * 0.15;
+        const y = (e.clientY - centerY) * 0.15;
+        
+        el.style.transform = `translate(${x}px, ${y}px) scale(1.02)`;
+        el.style.transition = 'transform 0.1s ease-out';
+    });
+
+    el.addEventListener('mouseleave', () => {
+        el.style.transform = 'translate(0px, 0px) scale(1)';
+        el.style.transition = 'transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1)';
     });
 });
 
-document.querySelectorAll(".glass").forEach(section => {
-    observer.observe(section);
-});
-</script>
+// ========== SOUND INTERACTIONS ==========
+const interactiveEls = document.querySelectorAll('a, button, .project-card, .skill-item, .education-item');
 
-<!-- Typing Animation -->
-<script>
-const text = [
+interactiveEls.forEach(el => {
+    el.addEventListener('mouseenter', () => playSound(hoverSound));
+    el.addEventListener('click', () => playSound(clickSound));
+});
+
+// ========== SCROLL REVEAL ==========
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ========== TYPING ANIMATION ==========
+const phrases = [
     "Data Analyst",
     "Python | SQL | Power BI",
     "Turning Data into Insights"
 ];
+let phraseIdx = 0, charIdx = 0, deleting = false;
+const typingEl = document.getElementById('typing-el');
 
-let count = 0;
-let index = 0;
-let currentText = "";
-let letter = "";
-
-(function type(){
-    if(count === text.length){
-        count = 0;
+function typeLoop() {
+    const current = phrases[phraseIdx];
+    if (!deleting) {
+        typingEl.textContent = current.slice(0, ++charIdx);
+        if (charIdx === current.length) {
+            deleting = true;
+            return setTimeout(typeLoop, 2000);
+        }
+    } else {
+        typingEl.textContent = current.slice(0, --charIdx);
+        if (charIdx === 0) {
+            deleting = false;
+            phraseIdx = (phraseIdx + 1) % phrases.length;
+        }
     }
-
-    currentText = text[count];
-    letter = currentText.slice(0, ++index);
-
-    document.querySelector(".typing").textContent = letter;
-
-    if(letter.length === currentText.length){
-        setTimeout(() => {
-            index = 0;
-            count++;
-        }, 1200);
-    }
-
-    setTimeout(type, 70);
-})();
+    setTimeout(typeLoop, deleting ? 40 : 90);
+}
+typeLoop();
 </script>
 
 </body>
