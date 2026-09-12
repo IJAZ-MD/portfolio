@@ -1,36 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Ijaz | Data Analyst</title>
-<meta name="description" content="Mohamed Ijaz — Data Analyst skilled in Python, SQL, and Power BI. Turning raw data into actionable insights.">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Ijaz — Data Analyst & Business Intelligence Specialist</title>
+    <meta name="description" content="Mohamed Ijaz — Data Analyst skilled in Python, SQL, and Power BI. Transforming complex datasets into strategic business insights.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<!-- Particle Canvas Background -->
-<canvas id="particle-canvas"></canvas>
 
-<!-- Audio -->
-<audio id="hover-sound" preload="auto" src="https://cdn.pixabay.com/audio/2022/03/15/audio_53ca7e4417.mp3"></audio>
-<audio id="click-sound" preload="auto" src="https://cdn.pixabay.com/audio/2022/03/10/audio_b76e0ea58f.mp3"></audio>
 
-<!-- Sound Toggle -->
-<button id="sound-toggle" title="Toggle Sound">
-    <i class="fas fa-volume-up"></i>
-</button>
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <a href="#hero" class="nav-brand">
+        <span class="brand-dot"></span> IJAZ / DATA ANALYST
+    </a>
 
-<!-- HERO -->
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Toolstack</a></li>
+        <li><a href="#projects">Projects</a></li>
+    </ul>
+
+    <div class="nav-controls">
+        <div class="theme-dropdown" id="theme-dropdown">
+            <button id="theme-toggle" class="theme-btn" title="Switch Theme">
+                <i class="fas fa-palette"></i>
+                <span id="theme-label">Emerald</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </button>
+            <div class="theme-menu">
+                <button class="theme-opt active" data-theme-id="emerald">
+                    <span class="theme-dot" style="background: #10b981;"></span> Emerald Luxury
+                </button>
+                <button class="theme-opt" data-theme-id="obsidian">
+                    <span class="theme-dot" style="background: #38bdf8;"></span> Obsidian Cyan
+                </button>
+                <button class="theme-opt" data-theme-id="crimson">
+                    <span class="theme-dot" style="background: #fb7185;"></span> Cyber Crimson
+                </button>
+                <button class="theme-opt" data-theme-id="amber">
+                    <span class="theme-dot" style="background: #f59e0b;"></span> Warm Amber
+                </button>
+                <button class="theme-opt" data-theme-id="light">
+                    <span class="theme-dot" style="background: #0284c7; border: 1px solid rgba(0,0,0,0.2);"></span> Executive Light
+                </button>
+            </div>
+        </div>
+
+        <button id="sound-toggle" class="active" title="Toggle UI Sound Effects">
+            <i id="sound-icon" class="fas fa-volume-up"></i>
+            <span>Audio ON</span>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
 <header class="hero" id="hero">
     <div class="hero-container">
         <div class="hero-text">
-            <p class="hero-label">Hello, I'm</p>
-            <h1 class="name">Mohamed Ijaz</h1>
-            <p class="typing" id="typing-el"></p>
+            <div class="hero-badge">
+                <i class="fas fa-chart-pie"></i> Data Analyst & BI Specialist
+            </div>
+            
+            <h1 class="hero-title">Mohamed Ijaz</h1>
+            
+            <p class="hero-subtitle">
+                Specializing in <strong>Python, SQL, and Power BI</strong>. I transform complex, multi-source datasets into actionable business intelligence, interactive dashboards, and strategic trends.
+            </p>
+
+            <div class="hero-skills-list">
+                <span class="hero-skill-chip"><i class="fab fa-python" style="color:#38bdf8;"></i> Python (Pandas)</span>
+                <span class="hero-skill-chip"><i class="fas fa-database" style="color:#38bdf8;"></i> SQL (MySQL)</span>
+                <span class="hero-skill-chip"><i class="fas fa-chart-bar" style="color:#f59e0b;"></i> Power BI (DAX)</span>
+                <span class="hero-skill-chip"><i class="fas fa-file-excel" style="color:#10b981;"></i> Advanced Excel</span>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">
+                    <span>View Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="mailto:mohamedijaz1247@gmail.com" class="btn-secondary">
+                    <span>Get in Touch</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
 
             <div class="social-links">
                 <a href="mailto:mohamedijaz1247@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
@@ -39,322 +99,372 @@
             </div>
         </div>
 
-        <div class="hero-image">
-            <img src="ijxz2.jpeg" alt="Mohamed Ijaz">
+        <div class="hero-avatar-wrapper">
+            <img src="ijxz2.jpeg?v=3" alt="Mohamed Ijaz — Data Analyst">
         </div>
     </div>
 </header>
 
-<!-- ABOUT -->
-<section class="card reveal" id="about">
-    <h2><span class="section-number">01.</span> About Me</h2>
-    <p>
-        Passionate Data Analyst skilled in Python, SQL and Power BI.
-        I specialize in data cleaning, visualization and trend analysis.
-        I build interactive dashboards and extract insights that drive data-driven decisions.
-    </p>
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <div class="section-label">01 / ABOUT</div>
+    <h2 class="section-title">Data Analytics & Business Intelligence</h2>
+
+    <div class="about-card">
+        <div class="about-text">
+            <p>
+                I am a dedicated Data Analyst with advanced computer science training (BCA & MCA). My expertise centers on data cleaning, exploratory data analysis (EDA), predictive trend analysis, and designing clear executive dashboards.
+            </p>
+            <p>
+                Whether dissecting customer purchasing behavior, analyzing regional sales performance, or evaluating web search traffic trends, I focus on delivering data integrity and clear strategic insights.
+            </p>
+
+            <div class="about-features">
+                <div class="feature-box">
+                    <h4>Data Cleaning & Wrangling</h4>
+                    <p>Standardizing raw datasets with Python Pandas and SQL routines.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>KPI Dashboarding</h4>
+                    <p>Designing interactive Power BI and Excel dashboards for decision-makers.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>Trend Analytics</h4>
+                    <p>Evaluating time-series data and forecasting growth opportunities.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>SQL Query Optimization</h4>
+                    <p>Writing complex queries, joins, aggregations, and subqueries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
-<!-- EDUCATION -->
-<section class="card reveal" id="education">
-    <h2><span class="section-number">02.</span> Education</h2>
+<!-- EDUCATION SECTION (REAL COLLEGE CARDS) -->
+<section class="section" id="education">
+    <div class="section-label">02 / EDUCATION</div>
+    <h2 class="section-title">Academic Qualifications</h2>
 
-    <div class="education-item">
-        <a href="https://thenewcollege.edu.in/" target="_blank" class="edu-link">
-            <img src="https://thenewcollege.edu.in/wp-content/uploads/2022/05/logo.png" alt="The New College Logo">
-            <div>
-                <h3>Bachelor of Computer Applications (BCA)</h3>
-                <p>The New College</p>
+    <div class="education-grid">
+        <!-- The New College (BCA) -->
+        <div class="college-card">
+            <div class="college-image-banner">
+                <img src="college_new_college_real.jpg" alt="The New College Campus Chennai">
+                <div class="college-image-overlay"></div>
+                <span class="college-badge">BCA DEGREE</span>
             </div>
-        </a>
-    </div>
+            <div class="college-body">
+                <div class="college-header">
+                    <div class="college-logo">
+                        <img src="https://thenewcollege.edu.in/wp-content/uploads/2022/05/logo.png" alt="The New College Logo">
+                    </div>
+                    <div class="college-title">
+                        <h3>The New College</h3>
+                        <p>Bachelor of Computer Applications</p>
+                    </div>
+                </div>
+                <p class="college-desc">
+                    Comprehensive undergraduate study in computer science fundamentals, relational database management systems (RDBMS), data structures, and Python programming.
+                </p>
+                <div class="college-footer">
+                    <span class="college-location"><i class="fas fa-map-marker-alt"></i> Royapettah, Chennai</span>
+                    <a href="https://thenewcollege.edu.in/" target="_blank" class="college-link">
+                        <span>Official Website</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
 
-    <div class="education-item">
-        <a href="https://www.annauniv.edu/" target="_blank" class="edu-link">
-            <img src="https://upload.wikimedia.org/wikipedia/en/8/86/Anna_University_Logo.png" alt="Anna University Logo">
-            <div>
-                <h3>Master of Computer Applications (MCA)</h3>
-                <p>Anna University</p>
+        <!-- Anna University (MCA) -->
+        <div class="college-card">
+            <div class="college-image-banner">
+                <img src="college_anna_univ_real.jpg" alt="Anna University CEG Red Building Main Campus">
+                <div class="college-image-overlay"></div>
+                <span class="college-badge">MCA DEGREE</span>
             </div>
-        </a>
+            <div class="college-body">
+                <div class="college-header">
+                    <div class="college-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/86/Anna_University_Logo.png" alt="Anna University Logo">
+                    </div>
+                    <div class="college-title">
+                        <h3>Anna University</h3>
+                        <p>Master of Computer Applications</p>
+                    </div>
+                </div>
+                <p class="college-desc">
+                    Postgraduate master's specialization in Data Analytics, enterprise SQL database architectures, software system analytics, and machine learning fundamentals.
+                </p>
+                <div class="college-footer">
+                    <span class="college-location"><i class="fas fa-map-marker-alt"></i> Guindy, Chennai</span>
+                    <a href="https://www.annauniv.edu/" target="_blank" class="college-link">
+                        <span>Official Website</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
-<!-- SKILLS -->
-<section class="card reveal" id="skills">
-    <h2><span class="section-number">03.</span> Data Analyst Tools</h2>
+<!-- SKILLS SECTION -->
+<section class="section" id="skills">
+    <div class="section-label">03 / TOOLSTACK</div>
+    <h2 class="section-title">Technical Expertise</h2>
 
     <div class="skills-grid">
-        <div class="skill-item">
+        <div class="skill-card">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
-            <span>Python</span>
+            <h4>Python</h4>
+            <p>Pandas, NumPy, Matplotlib</p>
         </div>
-        <div class="skill-item">
-            <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" alt="Data Formulator">
-            <span>Data Formulator</span>
-        </div>
-        <div class="skill-item">
+        <div class="skill-card">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
-            <span>SQL</span>
+            <h4>SQL</h4>
+            <p>Queries, Joins, Aggregation</p>
         </div>
-        <div class="skill-item">
+        <div class="skill-card">
             <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI">
-            <span>Power BI</span>
+            <h4>Power BI</h4>
+            <p>DAX, Modeling, Dashboards</p>
         </div>
-        <div class="skill-item">
+        <div class="skill-card">
             <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" alt="Excel">
-            <span>Excel</span>
+            <h4>Excel</h4>
+            <p>Pivot Tables, Formulas</p>
         </div>
-        <div class="skill-item">
+        <div class="skill-card">
+            <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" alt="Data Formulator">
+            <h4>Data Formulator</h4>
+            <p>AI Visualization</p>
+        </div>
+        <div class="skill-card">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
-            <span>GitHub</span>
+            <h4>GitHub</h4>
+            <p>Version Control</p>
         </div>
     </div>
 </section>
 
-<!-- PROJECTS -->
-<section class="card reveal" id="projects">
-    <h2><span class="section-number">04.</span> Projects</h2>
+<!-- PROJECTS SECTION -->
+<section class="section" id="projects">
+    <div class="section-label">04 / PROJECTS</div>
+    <h2 class="section-title">Featured Analytics Repositories</h2>
 
     <div class="projects-grid">
+        <!-- Project 1 -->
         <div class="project-card">
-            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
-            <h3>Google Search Trend Analysis</h3>
-            <p>
-                Comparative time-series analysis of AI tools using Python 
-                with data visualization and trend insights.
-            </p>
-            <a href="https://github.com/IJAZ-MD/google-search-trend-analysis" target="_blank">
-                View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
+            <div class="project-banner">
+                <img src="project_google_trends.png" alt="Google Search Trend Analysis">
+            </div>
+            <div class="project-body">
+                <h3>Google Search Trend Analysis</h3>
+                <p>Time-series comparative analysis of artificial intelligence search trends using Python, highlighting growth velocity and moving averages.</p>
+                <div class="project-tags">
+                    <span class="tag-chip">Python</span>
+                    <span class="tag-chip">Pandas</span>
+                    <span class="tag-chip">Matplotlib</span>
+                    <span class="tag-chip">Seaborn</span>
+                </div>
+                <a href="https://github.com/IJAZ-MD/google-search-trend-analysis" target="_blank" class="project-link">
+                    <span>View Repository on GitHub</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
         </div>
 
+        <!-- Project 2 -->
         <div class="project-card">
-            <div class="project-icon"><i class="fas fa-users"></i></div>
-            <h3>Customer Behaviour Analysis</h3>
-            <p>
-                Customer purchasing pattern analysis with insights-driven dashboards 
-                and performance tracking.
-            </p>
-            <a href="https://github.com/IJAZ-MD/CUSTOMER_BEHAVIOUR_ANALYSIS" target="_blank">
-                View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
+            <div class="project-banner">
+                <img src="project_customer_behaviour.png" alt="Customer Behaviour Analysis">
+            </div>
+            <div class="project-body">
+                <h3>Customer Behaviour Analysis</h3>
+                <p>Customer purchasing pattern analysis featuring RFM segmentation, cohort matrices, and interactive Power BI dashboards.</p>
+                <div class="project-tags">
+                    <span class="tag-chip">SQL</span>
+                    <span class="tag-chip">Power BI</span>
+                    <span class="tag-chip">Excel</span>
+                    <span class="tag-chip">Cohort Analysis</span>
+                </div>
+                <a href="https://github.com/IJAZ-MD/CUSTOMER_BEHAVIOUR_ANALYSIS" target="_blank" class="project-link">
+                    <span>View Repository on GitHub</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
         </div>
 
+        <!-- Project 3 -->
         <div class="project-card">
-            <div class="project-icon"><i class="fas fa-map-marked-alt"></i></div>
-            <h3>Regional Sales Analysis</h3>
-            <p>
-                Regional sales performance evaluation with KPI tracking, 
-                trend analysis and actionable insights.
-            </p>
-            <a href="https://github.com/IJAZ-MD/Regional-sales-analysis" target="_blank">
-                View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
+            <div class="project-banner">
+                <img src="project_regional_sales.png" alt="Regional Sales Analysis">
+            </div>
+            <div class="project-body">
+                <h3>Regional Sales Analysis</h3>
+                <p>Multi-region sales performance evaluation with interactive map visualizers, KPI tracking, profit breakdown, and quarterly projections.</p>
+                <div class="project-tags">
+                    <span class="tag-chip">Power BI</span>
+                    <span class="tag-chip">Excel</span>
+                    <span class="tag-chip">SQL</span>
+                    <span class="tag-chip">KPI Dashboards</span>
+                </div>
+                <a href="https://github.com/IJAZ-MD/Regional-sales-analysis" target="_blank" class="project-link">
+                    <span>View Repository on GitHub</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
         </div>
 
+        <!-- Project 4 -->
         <div class="project-card">
-            <div class="project-icon"><i class="fas fa-globe"></i></div>
-            <h3>Web Traffic Analysis</h3>
-            <p>
-                Analyzing website traffic patterns, visitor engagement, and traffic sources
-                to optimize online presence and user acquisition.
-            </p>
-            <a href="https://github.com/IJAZ-MD/web-traffic-ananlysis" target="_blank">
-                View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
+            <div class="project-banner">
+                <img src="project_web_traffic.png" alt="Web Traffic Analysis">
+            </div>
+            <div class="project-body">
+                <h3>Web Traffic Analysis</h3>
+                <p>Evaluating website traffic acquisition channels, user bounce rates, and funnel retention to optimize online digital presence.</p>
+                <div class="project-tags">
+                    <span class="tag-chip">Python</span>
+                    <span class="tag-chip">SQL</span>
+                    <span class="tag-chip">Web Analytics</span>
+                </div>
+                <a href="https://github.com/IJAZ-MD/web-traffic-ananlysis" target="_blank" class="project-link">
+                    <span>View Repository on GitHub</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
         </div>
     </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
-    <p>&copy; 2026 Mohamed Ijaz &middot; mohamedijaz1247@gmail.com</p>
+    <p>&copy; 2026 Mohamed Ijaz &middot; <a href="mailto:mohamedijaz1247@gmail.com">mohamedijaz1247@gmail.com</a></p>
 </footer>
 
+<!-- JAVASCRIPT: REFINED AUDIO & ROBUST SCROLL SOUND ENGINE -->
 <script>
-// ========== ANTIGRAVITY GRID PARTICLE SYSTEM ==========
-const canvas = document.getElementById('particle-canvas');
-const ctx = canvas.getContext('2d');
-let mouse = { x: -1000, y: -1000 };
-let dots = [];
-const DOT_SPACING = 30;
-const REPULSE_RADIUS = 120;
-const RETURN_SPEED = 0.08;
-const REPULSE_FORCE = 0.4;
-const FRICTION = 0.92;
-
-function resize() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-    initGrid();
-}
-
-class Dot {
-    constructor(x, y) {
-        this.baseX = x;
-        this.baseY = y;
-        this.x = x;
-        this.y = y;
-        this.vx = 0;
-        this.vy = 0;
-        this.size = 1.2;
-        this.color = 'rgba(34, 211, 238, 0.35)';
-    }
-
-    draw() {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fillStyle = this.color;
-        ctx.fill();
-    }
-
-    update() {
-        const dx = mouse.x - this.x;
-        const dy = mouse.y - this.y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
-
-        if (dist < REPULSE_RADIUS) {
-            const angle = Math.atan2(dy, dx);
-            const force = (REPULSE_RADIUS - dist) / REPULSE_RADIUS;
-            this.vx -= Math.cos(angle) * force * 15;
-            this.vy -= Math.sin(angle) * force * 15;
-        }
-
-        // Spring physics
-        const springX = (this.baseX - this.x) * RETURN_SPEED;
-        const springY = (this.baseY - this.y) * RETURN_SPEED;
-
-        this.vx += springX;
-        this.vy += springY;
-        this.vx *= FRICTION;
-        this.vy *= FRICTION;
-
-        this.x += this.vx;
-        this.y += this.vy;
-    }
-}
-
-function initGrid() {
-    dots = [];
-    const rows = Math.ceil(canvas.height / DOT_SPACING) + 1;
-    const cols = Math.ceil(canvas.width / DOT_SPACING) + 1;
-
-    for (let i = 0; i < rows; i++) {
-        for (let j = 0; j < cols; j++) {
-            dots.push(new Dot(j * DOT_SPACING, i * DOT_SPACING));
-        }
-    }
-}
-
-function animateParticles() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    dots.forEach(dot => {
-        dot.update();
-        dot.draw();
-    });
-    requestAnimationFrame(animateParticles);
-}
-
-window.addEventListener('mousemove', e => {
-    mouse.x = e.clientX;
-    mouse.y = e.clientY;
-});
-
-window.addEventListener('resize', resize);
-
-resize();
-animateParticles();
-
-// ========== SOUND SYSTEM ==========
+let audioCtx = null;
 let soundEnabled = true;
-const hoverSound = document.getElementById('hover-sound');
-const clickSound = document.getElementById('click-sound');
-const soundToggle = document.getElementById('sound-toggle');
 
-hoverSound.volume = 0.15;
-clickSound.volume = 0.2;
-
-soundToggle.addEventListener('click', () => {
-    soundEnabled = !soundEnabled;
-    soundToggle.innerHTML = soundEnabled
-        ? '<i class="fas fa-volume-up"></i>'
-        : '<i class="fas fa-volume-mute"></i>';
-});
-
-function playSound(sound) {
-    if (!soundEnabled) return;
-    const s = sound.cloneNode();
-    s.volume = sound.volume;
-    s.play().catch(() => {});
-}
-
-// ========== MAGNETIC CARDS ==========
-const magneticEls = document.querySelectorAll('.project-card, .skill-item, .education-item, .hero-image img');
-
-magneticEls.forEach(el => {
-    el.addEventListener('mousemove', e => {
-        const rect = el.getBoundingClientRect();
-        const centerX = rect.left + rect.width / 2;
-        const centerY = rect.top + rect.height / 2;
-        const x = (e.clientX - centerX) * 0.15;
-        const y = (e.clientY - centerY) * 0.15;
-        
-        el.style.transform = `translate(${x}px, ${y}px) scale(1.02)`;
-        el.style.transition = 'transform 0.1s ease-out';
-    });
-
-    el.addEventListener('mouseleave', () => {
-        el.style.transform = 'translate(0px, 0px) scale(1)';
-        el.style.transition = 'transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1)';
-    });
-});
-
-// ========== SOUND INTERACTIONS ==========
-const interactiveEls = document.querySelectorAll('a, button, .project-card, .skill-item, .education-item');
-
-interactiveEls.forEach(el => {
-    el.addEventListener('mouseenter', () => playSound(hoverSound));
-    el.addEventListener('click', () => playSound(clickSound));
-});
-
-// ========== SCROLL REVEAL ==========
-const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-        }
-    });
-}, { threshold: 0.08 });
-
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-// ========== TYPING ANIMATION ==========
-const phrases = [
-    "Data Analyst",
-    "Python | SQL | Power BI",
-    "Turning Data into Insights"
-];
-let phraseIdx = 0, charIdx = 0, deleting = false;
-const typingEl = document.getElementById('typing-el');
-
-function typeLoop() {
-    const current = phrases[phraseIdx];
-    if (!deleting) {
-        typingEl.textContent = current.slice(0, ++charIdx);
-        if (charIdx === current.length) {
-            deleting = true;
-            return setTimeout(typeLoop, 2000);
-        }
-    } else {
-        typingEl.textContent = current.slice(0, --charIdx);
-        if (charIdx === 0) {
-            deleting = false;
-            phraseIdx = (phraseIdx + 1) % phrases.length;
-        }
+function getAudioContext() {
+    if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     }
-    setTimeout(typeLoop, deleting ? 40 : 90);
+    if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+    }
+    return audioCtx;
 }
-typeLoop();
+
+// Global user interaction listener to unlock audio on first interaction
+const unlockEvents = ['click', 'touchstart', 'scroll', 'wheel', 'keydown'];
+unlockEvents.forEach(evt => {
+    window.addEventListener(evt, () => getAudioContext(), { passive: true });
+});
+
+// Click / Hover micro-tick sound
+function playSubtleClick() {
+    if (!soundEnabled) return;
+    try {
+        const ctx = getAudioContext();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(650, now);
+        osc.frequency.exponentialRampToValueAtTime(320, now + 0.025);
+        gain.gain.setValueAtTime(0.04, now);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.025);
+
+        osc.start(now);
+        osc.stop(now + 0.025);
+    } catch (e) {}
+}
+
+
+
+// Sound Toggle Button
+const soundToggle = document.getElementById('sound-toggle');
+const soundIcon = document.getElementById('sound-icon');
+const soundLabel = soundToggle.querySelector('span');
+
+soundToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    soundEnabled = !soundEnabled;
+    soundToggle.classList.toggle('active', soundEnabled);
+    soundIcon.className = soundEnabled ? 'fas fa-volume-up' : 'fas fa-volume-mute';
+    soundLabel.textContent = soundEnabled ? 'Audio ON' : 'Audio OFF';
+    playSubtleClick();
+});
+
+document.querySelectorAll('a, button, .project-card, .college-card, .skill-card').forEach(el => {
+    el.addEventListener('click', playSubtleClick);
+});
+
+// THEME SWITCHER LOGIC
+const themeDropdown = document.getElementById('theme-dropdown');
+const themeToggle = document.getElementById('theme-toggle');
+const themeLabel = document.getElementById('theme-label');
+const themeOptions = document.querySelectorAll('.theme-opt');
+
+const themeNames = {
+    emerald: 'Emerald',
+    obsidian: 'Obsidian',
+    crimson: 'Crimson',
+    amber: 'Amber',
+    light: 'Light'
+};
+
+function setTheme(themeId, save = true) {
+    if (!themeNames[themeId]) themeId = 'emerald';
+    document.documentElement.setAttribute('data-theme', themeId);
+    themeLabel.textContent = themeNames[themeId];
+    
+    themeOptions.forEach(opt => {
+        opt.classList.toggle('active', opt.dataset.themeId === themeId);
+    });
+
+    if (save) {
+        localStorage.setItem('portfolio-theme', themeId);
+    }
+}
+
+// Toggle Dropdown
+themeToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    themeDropdown.classList.toggle('open');
+    playSubtleClick();
+});
+
+// Close dropdown on outside click
+document.addEventListener('click', (e) => {
+    if (!themeDropdown.contains(e.target)) {
+        themeDropdown.classList.remove('open');
+    }
+});
+
+// Option Click
+themeOptions.forEach(opt => {
+    opt.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const selectedTheme = opt.dataset.themeId;
+        setTheme(selectedTheme);
+        themeDropdown.classList.remove('open');
+        playSubtleClick();
+    });
+});
+
+// Initialize Saved Theme
+const savedTheme = localStorage.getItem('portfolio-theme') || 'emerald';
+setTheme(savedTheme, false);
 </script>
 
 </body>
